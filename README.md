@@ -2,7 +2,7 @@
 
 A case study of the May 2026 ShinyHunters breach of Instructure's Canvas LMS: attack path, timeline, containment failures, and what higher-ed IT should take from it.
 
-**Read the full report:** [Canvas-LMS-Data-Exfiltration-Analysis.pdf]([https://github.com/dhruvbhatia2701/Canvas-LMS-Hack-Analysis-Report/blob/main/Canvas%20LMS%20Data%20Exfiltration%20Analysis.pdf])
+**Read the full report:** [Canvas-LMS-Data-Exfiltration-Analysis.pdf]((https://github.com/dhruvbhatia2701/Canvas-LMS-Hack-Analysis-Report/blob/main/Canvas%20LMS%20Data%20Exfiltration%20Analysis.pdf))
 
 ---
 
