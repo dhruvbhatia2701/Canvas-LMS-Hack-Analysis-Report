@@ -41,4 +41,4 @@ Instructure detected the intrusion on 29 April and revoked access. The group ret
 
 ---
 
-Bhatia, D. (2026). *Canvas LMS Data Exfiltration Analysis.*
+Bhatia, Dhruv (2026). *Canvas LMS Data Exfiltration Analysis.*
